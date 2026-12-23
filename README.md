@@ -5,7 +5,7 @@
 包含部分公共课的考试范围和题库<br>
 包含c语言的题库和考试系统<br>
 包含近代史和习概和马原的离线刷题网页（可自行打包apk）<br>
-()<br>
+(https://github.com/zyt21/Qqhru-test-paper/tree/main/%E8%BF%91%E4%BB%A3%E5%8F%B2-%E4%B9%A0%E6%A6%82-%E9%A9%AC%E5%8E%9F%E5%88%B7%E9%A2%98%E8%BD%AF%E4%BB%B6)<br>
 
 
 ## 免责声明
